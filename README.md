@@ -18,7 +18,7 @@ and answers in French, with page citations.
 
 ## Requirements
 - Python 3.10 to 3.12
-- [Ollama](https://ollama.com) installed and running
+- [Ollama](https://ollama.com) installed and running model.
 - About 8 GB of RAM for the 7B model
 
 ## Setup
